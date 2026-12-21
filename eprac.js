@@ -58,7 +58,7 @@ console.log("Find Employee which is in HR Department=");
 console.log(empdepartment);
 
 const empsalaryfilter=employees.filter(employee=>{
-    return employee.salary > 30000;
+    return employee.salary > 38000;
 });
 console.log("Employee whose Salary higher then 30000=");
 console.log(empsalaryfilter);
@@ -68,3 +68,15 @@ const findemp=employees.map(employee=>{
 });
 console.log("All Employees name are=");
 console.log(findemp);
+//all emp age
+const empage=employees.map(employee=>{
+    return employee.age;
+});
+console.log("All Employees Age=");
+console.log(empage);
+
+const empdep=employees.map(employee=>{
+    return employee.department;
+});
+console.log("All Employees Department=");
+console.log(empdep);
