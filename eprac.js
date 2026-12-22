@@ -86,3 +86,10 @@ const lowSalary=employees.filter(employee=>{
 });
 console.log("Salary less then 35000 Employees=");
 console.log(lowSalary);
+
+const itEmployees = employees.filter(employee => {
+    return employee.department === "IT";
+});
+
+console.log("IT Department Employees:");
+console.log(itEmployees);
