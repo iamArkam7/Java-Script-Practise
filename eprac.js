@@ -80,3 +80,9 @@ const empdep=employees.map(employee=>{
 });
 console.log("All Employees Department=");
 console.log(empdep);
+
+const lowSalary=employees.filter(employee=>{
+    return employee.salary < 35000;
+});
+console.log("Salary less then 35000 Employees=");
+console.log(lowSalary);
